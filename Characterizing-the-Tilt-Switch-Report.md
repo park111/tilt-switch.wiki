@@ -1,0 +1,5 @@
+## Background:
+A tilt switch is a simple on/off switch that is dependent solely on the angle of tilt of the device. The device is on for angles of 0-45 and 135-180 according to the datasheet. The circuit is open for angels between 45-135. The data sheet can be accessed at https://sten-eswitch-13110800-production.s3.amazonaws.com/system/asset/product_line/data_sheet/128/TM1000.pdf. The obvious angles to test for breakpoints or inaccuracy are right around 0/180, 45, and 135. 
+
+## Testing
+In order to test a tilt switch the only tools required are a working tilt switch circuit, a level, and a protractor. My process of testing was to tape the tilt switch to the edge of a protractor and tape the protractor to the wall. My code is programmed to constantly poll the tilt switch's status of open or close and if the circuit is closed(between 0-45 or 135-180) the embedded LED on the arduino will turn on and turn off when the circuit is open. This program should allow accurate testing of the tilt switch as it polls every 50 ms. 
